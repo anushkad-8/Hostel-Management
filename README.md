@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
 
 # Getting Started
@@ -77,3 +78,7 @@ To learn more about React Native, take a look at the following resources:
 - [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
 - [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
 - [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+=======
+# Hostel-Management
+To address the issues faced by hostel, there is a need to develop a digitalized system that automates and streamlines the tracking process, ensuring accurate and real-time recording of entry and exit data. The proposed solution should enhance security, minimize manual errors, and simplify the process for both residents and administrators.    
+>>>>>>> 87d60993cdcc29d3201c1f611d52fbc897d4a3fe
